@@ -7,7 +7,7 @@
 
 Name:             jansi-native
 Version:          1.4
-Release:          8%{?dist}
+Release:          10%{?dist}
 Summary:          Jansi Native implements the JNI Libraries used by the Jansi project
 Group:            Development/Libraries
 License:          ASL 2.0
@@ -80,6 +80,12 @@ cp -p target/%{name}-%{version}-linux%{bits}.jar $RPM_BUILD_ROOT%{_jnidir}/%{nam
 %doc license.txt
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 1.4-10
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.4-9
+- Mass rebuild 2013-12-27
+
 * Mon Nov 11 2013 Stanislav Ochotnicky <sochotnicky@redhat.com> - 1.4-8
 - Install attached artifacts for proper classifier provides
 - Enable aarch64 support
